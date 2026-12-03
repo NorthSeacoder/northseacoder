@@ -48,7 +48,7 @@
 <table>
   <tr>
     <td align="center">
-      <h3>📚 1,727+</h3>
+      <h3>📚 1,730+</h3>
       <p>累计收录前端优质文章</p>
     </td>
     <td align="center">
@@ -56,11 +56,11 @@
       <p>实时监听 RSS 源</p>
     </td>
     <td align="center">
-      <h3>🚀 +2</h3>
+      <h3>🚀 +3</h3>
       <p>本次新增内容</p>
     </td>
     <td align="center">
-      <h3>🆕 2</h3>
+      <h3>🆕 3</h3>
       <p>本轮有更新的订阅源</p>
     </td>
   </tr>
@@ -69,12 +69,14 @@
 
 ## 🌟 最近更新亮点
 
-> 已从 <strong>2</strong> 个来源筛选最新的 <strong>2</strong> 条内容
+> 已从 <strong>3</strong> 个来源筛选最新的 <strong>3</strong> 条内容
 
 
-- **2026-12-02** · [PH今日热榜-|-2026-12-02](https://decohack.com/producthunt-daily-2026-12-02/) _(来自 DecoHack-独立开发者的灵感周刊)_
+- **2026-12-03** · [Why-Node's-event-loop-monitor-can-miss-a-3-second-stall](https://nodeweekly.com/issues/650) _(来自 Node-Weekly)_
 
-- **2026-12-01** · [A-month-with-JavaScript-off-by-default](https://javascriptweekly.com/issues/813) _(来自 JavaScript-Weekly)_
+- **2026-12-03** · [PH今日热榜-|-2026-12-03](https://decohack.com/producthunt-daily-2026-12-03/) _(来自 DecoHack-独立开发者的灵感周刊)_
+
+- **2026-12-02** · [Why-do-sites-all-look-the-same,-and-is-AI-making-it-worse?](https://frontendfoc.us/issues/769) _(来自 Frontend-Focus)_
 
 
 
@@ -97,22 +99,22 @@
 - 默认从 [`data/rss.json`](./data/rss.json) 读取 RSS 订阅配置
 - 支持通过环境变量 `RSS_FEEDS` / `RSS_CONFIG` 覆盖，详见 [RSS 配置说明](./RSS_CONFIG.md)
 
-> ⏰ 更新时间: 2026-12-02 15:12:45 · 🚀 本次新增: +2 · ![](/assets/dot.png) 表示有更新 · [文章分类](./TAGS.md)
+> ⏰ 更新时间: 2026-12-03 19:46:56 · 🚀 本次新增: +3 · ![](/assets/dot.png) 表示有更新 · [文章分类](./TAGS.md)
 
 ## 文章来源
 
 <div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin: 1.25rem 0 2rem;">
 
   <a href="#node-weekly" style="padding: 0.45rem 0.9rem; border: 1px solid #d0d7de; border-radius: 999px; text-decoration: none; color: inherit; font-weight: 500; background: #f6f8fa;">
-    Node-Weekly
+    Node-Weekly <img src="/assets/dot.png" alt="本次有更新" style="vertical-align: middle; margin-left: 0.25rem; width: 12px; height: 12px;" />
   </a>
 
   <a href="#javascript-weekly" style="padding: 0.45rem 0.9rem; border: 1px solid #d0d7de; border-radius: 999px; text-decoration: none; color: inherit; font-weight: 500; background: #f6f8fa;">
-    JavaScript-Weekly <img src="/assets/dot.png" alt="本次有更新" style="vertical-align: middle; margin-left: 0.25rem; width: 12px; height: 12px;" />
+    JavaScript-Weekly
   </a>
 
   <a href="#frontend-focus" style="padding: 0.45rem 0.9rem; border: 1px solid #d0d7de; border-radius: 999px; text-decoration: none; color: inherit; font-weight: 500; background: #f6f8fa;">
-    Frontend-Focus
+    Frontend-Focus <img src="/assets/dot.png" alt="本次有更新" style="vertical-align: middle; margin-left: 0.25rem; width: 12px; height: 12px;" />
   </a>
 
   <a href="#react-status" style="padding: 0.45rem 0.9rem; border: 1px solid #d0d7de; border-radius: 999px; text-decoration: none; color: inherit; font-weight: 500; background: #f6f8fa;">
@@ -140,12 +142,14 @@
 ## 文章链接
 
 
-<details>
+<details open>
 <summary id="node-weekly">
-  <strong>Node-Weekly</strong>
+  <strong>Node-Weekly</strong> <img src="/assets/dot.png" alt="本次有更新" />
 </summary>
 <p></p>
 
+
+- **2026-12-03** - [Why-Node's-event-loop-monitor-can-miss-a-3-second-stall](https://nodeweekly.com/issues/650) <img src="/assets/new.png" alt="NEW" />
 
 - **2026-11-26** - [node:sqlite-marked-stable](https://nodeweekly.com/issues/649)
 
@@ -185,8 +189,6 @@
 
 - **2026-07-02** - [37-CLI-best-practices-for-Node-devs](https://nodeweekly.com/issues/631)
 
-- **2026-06-25** - [Node.js-26.4-lands-package-maps](https://nodeweekly.com/issues/630)
-
 
 <div align="right">
 <a href="/category/details/Node-Weekly.md">查看更多</a> | <a href="#top">⬆ 返回顶部</a>
@@ -194,14 +196,14 @@
 </details>
 
 
-<details open>
+<details>
 <summary id="javascript-weekly">
-  <strong>JavaScript-Weekly</strong> <img src="/assets/dot.png" alt="本次有更新" />
+  <strong>JavaScript-Weekly</strong>
 </summary>
 <p></p>
 
 
-- **2026-12-01** - [A-month-with-JavaScript-off-by-default](https://javascriptweekly.com/issues/813) <img src="/assets/new.png" alt="NEW" />
+- **2026-12-01** - [A-month-with-JavaScript-off-by-default](https://javascriptweekly.com/issues/813)
 
 - **2026-11-24** - [Bundler-free-npm-imports-in-the-browser](https://javascriptweekly.com/issues/812)
 
@@ -248,12 +250,14 @@
 </details>
 
 
-<details>
+<details open>
 <summary id="frontend-focus">
-  <strong>Frontend-Focus</strong>
+  <strong>Frontend-Focus</strong> <img src="/assets/dot.png" alt="本次有更新" />
 </summary>
 <p></p>
 
+
+- **2026-12-02** - [Why-do-sites-all-look-the-same,-and-is-AI-making-it-worse?](https://frontendfoc.us/issues/769) <img src="/assets/new.png" alt="NEW" />
 
 - **2026-11-25** - [The-things-you-can-now-do-directly-in-the-browser](https://frontendfoc.us/issues/768)
 
@@ -292,8 +296,6 @@
 - **2026-07-22** - [Rebuilding-the-World-Cup-table-with-CSS-Subgrid](https://frontendfoc.us/issues/751)
 
 - **2026-07-15** - [Does-the-frontend-still-need-build-tools?](https://frontendfoc.us/issues/750)
-
-- **2026-07-08** - [Edge-gets-started-on-CSS-mixins](https://frontendfoc.us/issues/749)
 
 
 <div align="right">
@@ -525,7 +527,9 @@
 <p></p>
 
 
-- **2026-12-02** - [PH今日热榜-|-2026-12-02](https://decohack.com/producthunt-daily-2026-12-02/) <img src="/assets/new.png" alt="NEW" />
+- **2026-12-03** - [PH今日热榜-|-2026-12-03](https://decohack.com/producthunt-daily-2026-12-03/) <img src="/assets/new.png" alt="NEW" />
+
+- **2026-12-02** - [PH今日热榜-|-2026-12-02](https://decohack.com/producthunt-daily-2026-12-02/)
 
 - **2026-11-30** - [PH今日热榜-|-2026-11-30](https://decohack.com/producthunt-daily-2026-11-30/)
 
@@ -562,8 +566,6 @@
 - **2026-11-14** - [PH今日热榜-|-2026-11-14](https://decohack.com/producthunt-daily-2026-11-14/)
 
 - **2026-11-13** - [PH今日热榜-|-2026-11-13](https://decohack.com/producthunt-daily-2026-11-13/)
-
-- **2026-11-12** - [PH今日热榜-|-2026-11-12](https://decohack.com/producthunt-daily-2026-11-12/)
 
 
 <div align="right">
