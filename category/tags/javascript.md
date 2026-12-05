@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-04 13:28:06。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-05 01:09:26。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## JavaScript
 
@@ -102,6 +102,7 @@
 - [2024-10-30-Content-aware-components,-and-blazing-fast-tools](https://frontendfoc.us/issues/666) 
 - [2024-10-02-The-Web-Components-debate](https://frontendfoc.us/issues/662) 
 - [2023-08-02-Are-you-using-Web-Components-yet?](https://frontendfoc.us/issues/604) 
+- [2026-12-04-Next.js-16.5-and-Storybook-11](https://react.statuscode.com/issues/500) 
 - [2026-11-20-Why-Next.js-has-had-so-many-security-advisories](https://react.statuscode.com/issues/498) 
 - [2026-08-28-Moving-a-400-route-app-from-Next.js-to-TanStack-Start](https://react.statuscode.com/issues/488) 
 - [2026-08-14-The-Next.js-team-is-doing-a-Reddit-AMA](https://react.statuscode.com/issues/487) 
