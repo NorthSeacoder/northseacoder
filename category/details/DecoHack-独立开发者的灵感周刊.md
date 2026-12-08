@@ -1,10 +1,11 @@
-:alarm_clock: 更新时间: 2026-12-07 00:28:16。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-08 06:10:57。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## DecoHack-独立开发者的灵感周刊
 
 
 
 
+- [2026-12-07-PH今日热榜-|-2026-12-07](https://decohack.com/producthunt-daily-2026-12-07/) 
 - [2026-12-06-PH今日热榜-|-2026-12-06](https://decohack.com/producthunt-daily-2026-12-06/) 
 - [2026-12-05-PH今日热榜-|-2026-12-05](https://decohack.com/producthunt-daily-2026-12-05/) 
 - [2026-12-04-PH今日热榜-|-2026-12-04](https://decohack.com/producthunt-daily-2026-12-04/) 
