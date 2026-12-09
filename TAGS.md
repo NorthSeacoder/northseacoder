@@ -1,6 +1,6 @@
 > 提示：只是根据文章标题简单匹配分类
 
-:alarm_clock: 更新时间: 2026-12-08 06:10:57。[文章来源](/README.md)
+:alarm_clock: 更新时间: 2026-12-09 03:51:06。[文章来源](/README.md)
 
 ## 文章分类
 
@@ -140,11 +140,11 @@
 - [【Node-Weekly】The-latest-npm-registry-shenanigans](https://nodeweekly.com/issues/516)
 - [【Node-Weekly】Polyfills-gone-rogue](https://nodeweekly.com/issues/503)
 - [【Node-Weekly】You-can-run-GitHub-Gists-with-npx](https://nodeweekly.com/issues/501)
+- [【JavaScript-Weekly】Why-ESLint-isn't-being-rewritten-in-Rust](https://javascriptweekly.com/issues/814)
 - [【JavaScript-Weekly】Bundler-free-npm-imports-in-the-browser](https://javascriptweekly.com/issues/812)
 - [【JavaScript-Weekly】Will-npm-v12-reject-your-.npmrc?](https://javascriptweekly.com/issues/792)
 - [【JavaScript-Weekly】How-to-vet-an-npm-package-in-2026](https://javascriptweekly.com/issues/788)
 - [【JavaScript-Weekly】npm-and-pnpm-introduce-staged-publishing](https://javascriptweekly.com/issues/787)
-- [【JavaScript-Weekly】Cryptographically-valid-malware-hits-npm](https://javascriptweekly.com/issues/785)
 - [......【查看更多】......](/category/tags/pack-build.md)
 
 <div align="right"><a href="#文章分类">⬆ &nbsp;返回顶部</a></div>
@@ -382,6 +382,7 @@
 
 
 
+- [【张鑫旭-鑫空间-鑫生活】Loading-Lazy懒加载终于可以用在音视频上啦](https://www.zhangxinxu.com/wordpress/2026/12/loading-lazy-video-audio/)
 - [【DecoHack-独立开发者的灵感周刊】独立产品灵感周刊-DecoHack-#067-–-摸鱼神器与AI视频创作工具](https://decohack.com/decohack-067-moyushenqi-ai-shengcheng/)
 - [【DecoHack-独立开发者的灵感周刊】每月赚3万美金的短视频制作工具-独立产品灵感周刊-DecoHack-#059](https://decohack.com/%e6%af%8f%e6%9c%88%e8%b5%9a3%e4%b8%87%e7%be%8e%e9%87%91%e7%9a%84%e7%9f%ad%e8%a7%86%e9%a2%91%e5%88%b6%e4%bd%9c%e5%b7%a5%e5%85%b7-%e7%8b%ac%e7%ab%8b%e4%ba%a7%e5%93%81%e7%81%b5%e6%84%9f%e5%91%a8%e5%88%8a/)
 - [......【查看更多】......](/category/tags/audio-video.md)

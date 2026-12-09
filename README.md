@@ -48,7 +48,7 @@
 <table>
   <tr>
     <td align="center">
-      <h3>📚 1,736+</h3>
+      <h3>📚 1,739+</h3>
       <p>累计收录前端优质文章</p>
     </td>
     <td align="center">
@@ -56,11 +56,11 @@
       <p>实时监听 RSS 源</p>
     </td>
     <td align="center">
-      <h3>🚀 +1</h3>
+      <h3>🚀 +3</h3>
       <p>本次新增内容</p>
     </td>
     <td align="center">
-      <h3>🆕 1</h3>
+      <h3>🆕 3</h3>
       <p>本轮有更新的订阅源</p>
     </td>
   </tr>
@@ -69,10 +69,14 @@
 
 ## 🌟 最近更新亮点
 
-> 已从 <strong>1</strong> 个来源筛选最新的 <strong>1</strong> 条内容
+> 已从 <strong>3</strong> 个来源筛选最新的 <strong>3</strong> 条内容
 
 
-- **2026-12-07** · [PH今日热榜-|-2026-12-07](https://decohack.com/producthunt-daily-2026-12-07/) _(来自 DecoHack-独立开发者的灵感周刊)_
+- **2026-12-08** · [Why-ESLint-isn't-being-rewritten-in-Rust](https://javascriptweekly.com/issues/814) _(来自 JavaScript-Weekly)_
+
+- **2026-12-08** · [Loading-Lazy懒加载终于可以用在音视频上啦](https://www.zhangxinxu.com/wordpress/2026/12/loading-lazy-video-audio/) _(来自 张鑫旭-鑫空间-鑫生活)_
+
+- **2026-12-08** · [PH今日热榜-|-2026-12-08](https://decohack.com/producthunt-daily-2026-12-08/) _(来自 DecoHack-独立开发者的灵感周刊)_
 
 
 
@@ -95,7 +99,7 @@
 - 默认从 [`data/rss.json`](./data/rss.json) 读取 RSS 订阅配置
 - 支持通过环境变量 `RSS_FEEDS` / `RSS_CONFIG` 覆盖，详见 [RSS 配置说明](./RSS_CONFIG.md)
 
-> ⏰ 更新时间: 2026-12-08 06:10:57 · 🚀 本次新增: +1 · ![](/assets/dot.png) 表示有更新 · [文章分类](./TAGS.md)
+> ⏰ 更新时间: 2026-12-09 03:51:06 · 🚀 本次新增: +3 · ![](/assets/dot.png) 表示有更新 · [文章分类](./TAGS.md)
 
 ## 文章来源
 
@@ -106,7 +110,7 @@
   </a>
 
   <a href="#javascript-weekly" style="padding: 0.45rem 0.9rem; border: 1px solid #d0d7de; border-radius: 999px; text-decoration: none; color: inherit; font-weight: 500; background: #f6f8fa;">
-    JavaScript-Weekly
+    JavaScript-Weekly <img src="/assets/dot.png" alt="本次有更新" style="vertical-align: middle; margin-left: 0.25rem; width: 12px; height: 12px;" />
   </a>
 
   <a href="#frontend-focus" style="padding: 0.45rem 0.9rem; border: 1px solid #d0d7de; border-radius: 999px; text-decoration: none; color: inherit; font-weight: 500; background: #f6f8fa;">
@@ -122,7 +126,7 @@
   </a>
 
   <a href="#张鑫旭-鑫空间-鑫生活" style="padding: 0.45rem 0.9rem; border: 1px solid #d0d7de; border-radius: 999px; text-decoration: none; color: inherit; font-weight: 500; background: #f6f8fa;">
-    张鑫旭-鑫空间-鑫生活
+    张鑫旭-鑫空间-鑫生活 <img src="/assets/dot.png" alt="本次有更新" style="vertical-align: middle; margin-left: 0.25rem; width: 12px; height: 12px;" />
   </a>
 
   <a href="#阮一峰的网络日志" style="padding: 0.45rem 0.9rem; border: 1px solid #d0d7de; border-radius: 999px; text-decoration: none; color: inherit; font-weight: 500; background: #f6f8fa;">
@@ -192,12 +196,14 @@
 </details>
 
 
-<details>
+<details open>
 <summary id="javascript-weekly">
-  <strong>JavaScript-Weekly</strong>
+  <strong>JavaScript-Weekly</strong> <img src="/assets/dot.png" alt="本次有更新" />
 </summary>
 <p></p>
 
+
+- **2026-12-08** - [Why-ESLint-isn't-being-rewritten-in-Rust](https://javascriptweekly.com/issues/814) <img src="/assets/new.png" alt="NEW" />
 
 - **2026-12-01** - [A-month-with-JavaScript-off-by-default](https://javascriptweekly.com/issues/813)
 
@@ -236,8 +242,6 @@
 - **2026-07-28** - [Anders-Hejlsberg-demos-TypeScript-7's-10x-speedup](https://javascriptweekly.com/issues/796)
 
 - **2026-07-21** - [The-coding-challenge-you-don't-want-to-pass](https://javascriptweekly.com/issues/795)
-
-- **2026-07-14** - [npm-12,-TypeScript-7,-and-Bun-in-Rust](https://javascriptweekly.com/issues/794)
 
 
 <div align="right">
@@ -408,12 +412,14 @@
 </details>
 
 
-<details>
+<details open>
 <summary id="张鑫旭-鑫空间-鑫生活">
-  <strong>张鑫旭-鑫空间-鑫生活</strong>
+  <strong>张鑫旭-鑫空间-鑫生活</strong> <img src="/assets/dot.png" alt="本次有更新" />
 </summary>
 <p></p>
 
+
+- **2026-12-08** - [Loading-Lazy懒加载终于可以用在音视频上啦](https://www.zhangxinxu.com/wordpress/2026/12/loading-lazy-video-audio/) <img src="/assets/new.png" alt="NEW" />
 
 - **2026-11-27** - [第一次使用AI-+-Figma-MCP开发网页小结](https://www.zhangxinxu.com/wordpress/2026/11/ai-figma-mcp/)
 
@@ -452,8 +458,6 @@
 - **2026-08-06** - [background-clip升级，支持边框或文字应用背景](https://www.zhangxinxu.com/wordpress/2026/08/background-clip-border-area-text/)
 
 - **2026-08-03** - [来了来了，Flex/Grid布局的间隙装饰线它来了](https://www.zhangxinxu.com/wordpress/2026/08/css-flex-grid-column-row-rule/)
-
-- **2026-07-29** - [Screen.isExtended、getScreenDetails与多显示器开发](https://www.zhangxinxu.com/wordpress/2026/07/windows-getscreendetails-isextended/)
 
 
 <div align="right">
@@ -523,7 +527,9 @@
 <p></p>
 
 
-- **2026-12-07** - [PH今日热榜-|-2026-12-07](https://decohack.com/producthunt-daily-2026-12-07/) <img src="/assets/new.png" alt="NEW" />
+- **2026-12-08** - [PH今日热榜-|-2026-12-08](https://decohack.com/producthunt-daily-2026-12-08/) <img src="/assets/new.png" alt="NEW" />
+
+- **2026-12-07** - [PH今日热榜-|-2026-12-07](https://decohack.com/producthunt-daily-2026-12-07/)
 
 - **2026-12-06** - [PH今日热榜-|-2026-12-06](https://decohack.com/producthunt-daily-2026-12-06/)
 
@@ -560,8 +566,6 @@
 - **2026-11-19** - [PH今日热榜-|-2026-11-19](https://decohack.com/producthunt-daily-2026-11-19/)
 
 - **2026-11-18** - [PH今日热榜-|-2026-11-18](https://decohack.com/producthunt-daily-2026-11-18/)
-
-- **2026-11-17** - [PH今日热榜-|-2026-11-17](https://decohack.com/producthunt-daily-2026-11-17/)
 
 
 <div align="right">
