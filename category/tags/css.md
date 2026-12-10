@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-09 03:51:06。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-10 07:47:02。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## CSS
 
@@ -8,6 +8,7 @@
 
 
 - [2026-08-13-Building-terminal-UIs-with-HTML-and-CSS](https://nodeweekly.com/issues/637) 
+- [2026-12-09-33-CSS-and-UI-features-Chrome-shipped-in-2026](https://frontendfoc.us/issues/770) 
 - [2026-10-21-Ten-CSS-features-worth-voting-for](https://frontendfoc.us/issues/763) 
 - [2026-09-30-Why-GitHub-now-ships-more-CSS,-not-less](https://frontendfoc.us/issues/760) 
 - [2026-09-23-12-CSS-features-that-can-retire-your-dependencies](https://frontendfoc.us/issues/759) 

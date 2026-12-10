@@ -1,10 +1,11 @@
-:alarm_clock: 更新时间: 2026-12-03 19:46:56。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-10 07:47:02。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## Frontend-Focus
 
 
 
 
+- [2026-12-09-33-CSS-and-UI-features-Chrome-shipped-in-2026](https://frontendfoc.us/issues/770) 
 - [2026-12-02-Why-do-sites-all-look-the-same,-and-is-AI-making-it-worse?](https://frontendfoc.us/issues/769) 
 - [2026-11-25-The-things-you-can-now-do-directly-in-the-browser](https://frontendfoc.us/issues/768) 
 - [2026-11-18-What-developers-think-of-HTML-right-now](https://frontendfoc.us/issues/767) 
