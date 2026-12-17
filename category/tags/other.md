@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-16 08:44:55。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-17 00:27:41。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 其它
 
@@ -60,6 +60,7 @@
 - [2023-07-27-Name-mangling](https://javascriptweekly.com/issues/649) 
 - [2023-07-13-htmx-in-100-seconds](https://javascriptweekly.com/issues/647) 
 - [2023-06-22-Svelte-4-released](https://javascriptweekly.com/issues/644) 
+- [2026-12-16-The-story-of-frontend-development-in-2026](https://frontendfoc.us/issues/771) 
 - [2026-12-02-Why-do-sites-all-look-the-same,-and-is-AI-making-it-worse?](https://frontendfoc.us/issues/769) 
 - [2026-11-25-The-things-you-can-now-do-directly-in-the-browser](https://frontendfoc.us/issues/768) 
 - [2026-11-11-Responsive-design-is-more-than-resizing-a-window](https://frontendfoc.us/issues/766) 
@@ -219,6 +220,7 @@
 - [2023-07-07-科技爱好者周刊（第-261-期）：黑客马拉松的正确方式](http://www.ruanyifeng.com/blog/2023/07/weely-issue-261.html) 
 - [2023-06-30-科技爱好者周刊（第-260-期）：你的旅程不会停在-Day-1](http://www.ruanyifeng.com/blog/2023/06/weekly-issue-260.html) 
 - [2023-06-16-科技爱好者周刊（第-259-期）：如何免费使用-ChatGPT](http://www.ruanyifeng.com/blog/2023/06/weekly-issue-259.html) 
+- [2026-12-16-PH今日热榜-|-2026-12-16](https://decohack.com/producthunt-daily-2026-12-16/) 
 - [2026-12-15-PH今日热榜-|-2026-12-15](https://decohack.com/producthunt-daily-2026-12-15/) 
 - [2026-12-13-PH今日热榜-|-2026-12-13](https://decohack.com/producthunt-daily-2026-12-13/) 
 - [2026-12-12-PH今日热榜-|-2026-12-12](https://decohack.com/producthunt-daily-2026-12-12/) 
