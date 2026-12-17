@@ -48,7 +48,7 @@
 <table>
   <tr>
     <td align="center">
-      <h3>📚 1,752+</h3>
+      <h3>📚 1,754+</h3>
       <p>累计收录前端优质文章</p>
     </td>
     <td align="center">
@@ -72,9 +72,9 @@
 > 已从 <strong>2</strong> 个来源筛选最新的 <strong>2</strong> 条内容
 
 
-- **2026-12-16** · [The-story-of-frontend-development-in-2026](https://frontendfoc.us/issues/771) _(来自 Frontend-Focus)_
+- **2026-12-17** · [What-happened-to-Node-in-2026](https://nodeweekly.com/issues/652) _(来自 Node-Weekly)_
 
-- **2026-12-16** · [PH今日热榜-|-2026-12-16](https://decohack.com/producthunt-daily-2026-12-16/) _(来自 DecoHack-独立开发者的灵感周刊)_
+- **2026-12-17** · [PH今日热榜-|-2026-12-17](https://decohack.com/producthunt-daily-2026-12-17/) _(来自 DecoHack-独立开发者的灵感周刊)_
 
 
 
@@ -97,14 +97,14 @@
 - 默认从 [`data/rss.json`](./data/rss.json) 读取 RSS 订阅配置
 - 支持通过环境变量 `RSS_FEEDS` / `RSS_CONFIG` 覆盖，详见 [RSS 配置说明](./RSS_CONFIG.md)
 
-> ⏰ 更新时间: 2026-12-17 00:27:41 · 🚀 本次新增: +2 · ![](/assets/dot.png) 表示有更新 · [文章分类](./TAGS.md)
+> ⏰ 更新时间: 2026-12-17 22:21:23 · 🚀 本次新增: +2 · ![](/assets/dot.png) 表示有更新 · [文章分类](./TAGS.md)
 
 ## 文章来源
 
 <div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin: 1.25rem 0 2rem;">
 
   <a href="#node-weekly" style="padding: 0.45rem 0.9rem; border: 1px solid #d0d7de; border-radius: 999px; text-decoration: none; color: inherit; font-weight: 500; background: #f6f8fa;">
-    Node-Weekly
+    Node-Weekly <img src="/assets/dot.png" alt="本次有更新" style="vertical-align: middle; margin-left: 0.25rem; width: 12px; height: 12px;" />
   </a>
 
   <a href="#javascript-weekly" style="padding: 0.45rem 0.9rem; border: 1px solid #d0d7de; border-radius: 999px; text-decoration: none; color: inherit; font-weight: 500; background: #f6f8fa;">
@@ -112,7 +112,7 @@
   </a>
 
   <a href="#frontend-focus" style="padding: 0.45rem 0.9rem; border: 1px solid #d0d7de; border-radius: 999px; text-decoration: none; color: inherit; font-weight: 500; background: #f6f8fa;">
-    Frontend-Focus <img src="/assets/dot.png" alt="本次有更新" style="vertical-align: middle; margin-left: 0.25rem; width: 12px; height: 12px;" />
+    Frontend-Focus
   </a>
 
   <a href="#react-status" style="padding: 0.45rem 0.9rem; border: 1px solid #d0d7de; border-radius: 999px; text-decoration: none; color: inherit; font-weight: 500; background: #f6f8fa;">
@@ -140,12 +140,14 @@
 ## 文章链接
 
 
-<details>
+<details open>
 <summary id="node-weekly">
-  <strong>Node-Weekly</strong>
+  <strong>Node-Weekly</strong> <img src="/assets/dot.png" alt="本次有更新" />
 </summary>
 <p></p>
 
+
+- **2026-12-17** - [What-happened-to-Node-in-2026](https://nodeweekly.com/issues/652) <img src="/assets/new.png" alt="NEW" />
 
 - **2026-12-10** - [A-proposal-that-could-double-Node-HTTP-server-throughput](https://nodeweekly.com/issues/651)
 
@@ -184,8 +186,6 @@
 - **2026-07-23** - [Domenic-Denicola's-modern-dev-setup](https://nodeweekly.com/issues/634)
 
 - **2026-07-16** - [The-life-of-a-~200ms-HTTP-request-to-a-Node-app](https://nodeweekly.com/issues/633)
-
-- **2026-07-09** - [npm-v12-and-TypeScript-7-released](https://nodeweekly.com/issues/632)
 
 
 <div align="right">
@@ -248,14 +248,14 @@
 </details>
 
 
-<details open>
+<details>
 <summary id="frontend-focus">
-  <strong>Frontend-Focus</strong> <img src="/assets/dot.png" alt="本次有更新" />
+  <strong>Frontend-Focus</strong>
 </summary>
 <p></p>
 
 
-- **2026-12-16** - [The-story-of-frontend-development-in-2026](https://frontendfoc.us/issues/771) <img src="/assets/new.png" alt="NEW" />
+- **2026-12-16** - [The-story-of-frontend-development-in-2026](https://frontendfoc.us/issues/771)
 
 - **2026-12-09** - [33-CSS-and-UI-features-Chrome-shipped-in-2026](https://frontendfoc.us/issues/770)
 
@@ -525,7 +525,9 @@
 <p></p>
 
 
-- **2026-12-16** - [PH今日热榜-|-2026-12-16](https://decohack.com/producthunt-daily-2026-12-16/) <img src="/assets/new.png" alt="NEW" />
+- **2026-12-17** - [PH今日热榜-|-2026-12-17](https://decohack.com/producthunt-daily-2026-12-17/) <img src="/assets/new.png" alt="NEW" />
+
+- **2026-12-16** - [PH今日热榜-|-2026-12-16](https://decohack.com/producthunt-daily-2026-12-16/)
 
 - **2026-12-15** - [PH今日热榜-|-2026-12-15](https://decohack.com/producthunt-daily-2026-12-15/)
 
@@ -562,8 +564,6 @@
 - **2026-11-26** - [PH今日热榜-|-2026-11-26](https://decohack.com/producthunt-daily-2026-11-26/)
 
 - **2026-11-25** - [PH今日热榜-|-2026-11-25](https://decohack.com/producthunt-daily-2026-11-25/)
-
-- **2026-11-24** - [PH今日热榜-|-2026-11-24](https://decohack.com/producthunt-daily-2026-11-24/)
 
 
 <div align="right">
